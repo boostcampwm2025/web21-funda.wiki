@@ -1,34 +1,102 @@
 ## 기본 전략
 Trunk Base Development + Dev 전략을 활용합니다.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/6c8df7fe-3feb-4298-8071-b55d861b4c15" />
+```mermaid
+%%{init: {
+  'logLevel': 'debug',
+  'theme': 'base',
+  'gitGraph': {
+    'showBranches': true,
+    'showCommitLabel': true,
+    'mainBranchName': 'main'
+  },
+  'themeVariables': {
+    'git0': '#FAEDCB',
+    'git1': '#DAF2ED',
+    'git2': '#C8E5FF',
+    'git3': '#F9D5E9',
+    'git4': '#EBDEFF',
+    'gitBranchLabel0': '#333333',
+    'gitBranchLabel1': '#333333',
+    'gitBranchLabel2': '#333333',
+    'gitBranchLabel3': '#333333',
+    'gitBranchLabel4': '#333333',
+    'commitLabelColor': '#333333',
+    'commitLabelBackground': '#ffffff'
+  }
+} }%%
+gitGraph
+    commit id:"init"
+
+    %% 0. MAIN (#FAEDCB - Cream)
+    %% 1. DEV (#DAF2ED - Mint)
+    branch dev
+    checkout dev
+    commit id:"dev setup"
+
+    %% 2. FEATURE 1 (#C8E5FF - Blue)
+    branch feature1
+    checkout feature1
+    commit id:"feat1: login"
+    checkout dev
+    merge feature1 id:"merge feat1"
+
+    %% 3. FEATURE 2 (#F9D5E9 - Pink)
+    branch feature2
+    checkout feature2
+    commit id:"feat2: board"
+    checkout dev
+    merge feature2 id:"merge feat2"
+
+    %% DEMO #1
+    checkout main
+    merge dev id:"Release v0.1" tag:"v0.1.0"
+
+    %% Next Dev Cycle
+    checkout dev
+    commit id:"dev work..."
+
+    %% 4. FIX (#EBDEFF - Lavender)
+    branch fix
+    checkout fix
+    commit id:"fix: login bug" type: HIGHLIGHT
+    checkout dev
+    merge fix id:"merge fix"
+
+    %% DEMO #2
+    checkout main
+    merge dev id:"Release v0.2" tag:"v0.2.0"
+```
 
 <br/>
 
-## 브랜치 네이밍 규칙
+## 📌 브랜치 네이밍 및 역할 (Branch Naming & Role)
 
-| 목적 | 브랜치명 예시 | 설명 |
-| --- | --- | --- |
-| 메인 배포용 | `main` | 항상 안정적인 배포 가능한 버전 |
-| 기능 통합용 | `dev(trunk)` | 현재 개발중인 버전 |
-| 기능 개발용 | `feature/example` | feature, fix / 설명 |
+목적 | 브랜치명 예시 | 설명
+-- | -- | --
+메인 (Stable) | main | 항상 안정적이며 배포된 버전입니다. 절대 직접 커밋하지 않습니다. dev 브랜치가 QA 완료 후 병합됩니다.
+통합 (Trunk) | dev | 모든 개발 작업의 중심입니다. 모든 작업 브랜치(feature, fix, chore)는 이 브랜치로 병합됩니다.
+기능 개발 | feature/new-login | 새로운 기능 개발용
+버그 수정 | fix/search-error | 모든 버그 수정용
+기타 작업 | chore/update-package | 라이브러리 업데이트, 설정 파일 수정 등 기능/버그 수정과 관련 없는 작업용
 
-<br/>
-
-## 작업 흐름 요약
-
-| 단계 | 설명 | 예시 |
-| --- | --- | --- |
-| 1 | 개인 레포로 fork 후 기능 개발 | `feature/example` |
-| 2 | 작업 커밋 후 저장 | `git commit -m "feat: login validation"` |
-| 2 | 충돌 해결 및 커밋 정리 | `git pull origin develop` + 충돌 해결 |
-| 5 | PR 생성 → `feature/example` | GitHub에서 Pull Request 작성 |
-| 6 | 통합 후 QA | `dev`에서 기능 통합 및 테스트 |
-| 7 | 특정 기능 완성 시 `release` 달아서 `main`으로 병합 | QA 완료 후 `main`에 merge |
 
 <br/>
 
-## 충돌 처리 원칙
+## 📝 작업 흐름 요약 (Workflow Summary)
 
-1. 충돌은 **개인 브랜치 내부에서만 해결**
-2. 해결이 어려우면 충돌 구간을 스크린샷 후 팀원과 상의
+단계 | 설명 | 예시
+-- | -- | --
+1 | 작업 브랜치 분기 | 항상 **최신 dev**에서 작업 브랜치를 분기합니다.
+2 | 작업 및 커밋 | 작업 완료 후 Conventional Commit 규칙에 따라 커밋합니다.
+3 | dev 동기화/ 충돌 해결 | PR 요청 전, 최신 dev의 내용을 당겨와 충돌을 해결합니다.
+4 | PR 생성 및 병합 | **feature/ → dev**로 PR을 생성하고, 리뷰 승인 후 Merge Commit 방식으로 병합합니다.
+5 | 배포 준비 및 배포 (CI/CD) | dev 브랜치가 안정화되면, 버전 태그를 붙입니다. <br/> CI/CD 파이프라인이 이 태그를 감지하여 dev를 main으로 병합(또는 배포)하고 프로덕션 환경에 배포합니다.
+
+<br/>
+
+## 🚫 충돌 처리 원칙 (Conflict Resolution Principles)
+
+1. 충돌 해결 위치: 충돌은 개인 작업 브랜치 내부에서만 해결해야 합니다.
+2. 동기화 방식: dev 브랜치와의 동기화는 반드시 git pull origin dev 명령을 사용하여 **병합 커밋(Merge Commit)**을 생성하는 방식으로 처리합니다.
+3. 충돌 처리 책임: 충돌이 발생하면 해당 브랜치의 작성자가 해결합니다. 해결이 어려울 경우, 충돌 구간을 스크린샷 후 팀원과 상의합니다.
