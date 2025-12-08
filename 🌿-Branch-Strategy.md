@@ -1,3 +1,7 @@
+> 기능 개발부터 배포까지 Git 브랜치 운용 규칙을 상세히 정의합니다.
+
+<br/>
+
 ## 🌳 기본 전략
 Trunk Base Development + Dev 전략을 활용합니다.
 
