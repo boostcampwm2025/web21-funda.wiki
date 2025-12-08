@@ -59,7 +59,7 @@ gitGraph
     %% 4. FIX (#EBDEFF - Lavender)
     branch fix
     checkout fix
-    commit id:"fix: login bug" type: HIGHLIGHT
+    commit id:"fix: login bug"
     checkout dev
     merge fix id:"merge fix"
 
