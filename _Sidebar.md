@@ -1,6 +1,6 @@
 ## Overview
 - [[Home]]
-
+- [[🌿 Branch Strategy]]
 ---
 
 ## Team Rule
@@ -8,7 +8,6 @@
 - [[🎯 Goal]]
 - [[Schedule]]
 - [[Convention]]
-
 
 ---
 
