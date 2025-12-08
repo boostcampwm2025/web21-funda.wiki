@@ -1,6 +1,7 @@
 ## Overview
 - [[Home]]
 - [[🛠️ Tech Stack]]
+- [[📂 Folder Structure]]
 - [[💾 Data Model]]
 - [[☁️ API]]
 
@@ -23,6 +24,7 @@
 
 ## 📚 Study & ADR
 - [[🎤 Tech Talk]]
+- [[ADR: someone's..]]
 
 ---
 
