@@ -10,7 +10,7 @@
 
 | 대상 | 규칙 | 예시 |
 | :--- | :--- | :--- |
-| 디렉토리명 | `kebab-case` 사용 | `user-profile`, `config-settings` |
+|  |  |  |
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 | 대상 | 규칙 | 예시 |
 | :--- | :--- | :--- |
-| 함수명 | `camelCase` | `getUserData`, `isLoading` |
+|  |  |  |
 
 <br/>
 
@@ -28,15 +28,7 @@
 
 | 설정 | 값 | 설명 |
 | :--- | :--- | :--- |
-| `"singleQuote"` | `true` | 작은따옴표(single quote) 사용 |
-| `"semi"` | `false` | 문장 끝에 세미콜론(semicolon) 사용 안 함 |
-| `"useTabs"` | `false` | 들여쓰기에 탭 대신 공백(space) 사용 |
-| `"tabWidth"` | `2` | 탭 너비(들여쓰기 너비)를 2개의 공백으로 설정 |
-| `"printWidth"` | `150` | 한 줄의 최대 길이를 150자로 설정 |
-| `"trailingComma"` | `all` | 가능한 모든 곳에 후행 쉼표(trailing comma) 사용 |
-| `"arrowParens"` | `avoid` | 화살표 함수에서 매개변수가 하나일 때 괄호 생략 |
-| **플러그인** | `prettier-plugin-tailwindcss` | Tailwind CSS 클래스명 자동 정렬 |
-| **플러그인** | `prettier-plugin-sort-imports` | import 문 자동 정렬 |
+|  |  |  |
 
 <br/>
 
@@ -55,7 +47,7 @@
 
 | Type | 설명 |
 | :--- | :--- |
-| **feature** | 기능 추가 |
+|  |  |
 
 <br/>
 
