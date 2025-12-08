@@ -1,13 +1,16 @@
 ## Overview
-- [[🏠 Home]]
+- [[🏠 Entry]]
+- [[🤝 Convention]]
 - [[🌿 Branch Strategy]]
+- [[☁️ API]]
+- [[🛠️ Tech Stack]]
+
 ---
 
 ## Team Rule
 - [[📜 Ground Rule]]
 - [[🎯 Goal]]
 - [[📅 Schedule]]
-- [[Convention]]
 
 ---
 
@@ -17,4 +20,4 @@
 ---
 
 ## Archive
-- [[1주차 회고]]
+- [[📒 1주차 회고]]
