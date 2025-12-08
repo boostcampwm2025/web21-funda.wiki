@@ -4,18 +4,16 @@
 
 ## 프론트엔드 구조
 
-```jsx
+```md
 src/
-└── App.tsx             # 애플리케이션 루트 컴포넌트
+└── App.tsx
 ```
 
 <br/>
+
 ## 백엔드
 
-> NestJS 기본 프로젝트 구조
-> 
-
-```yaml
+```md
 src/
-├── main.ts                 # 애플리케이션 진입
+└── main.ts
 ```
