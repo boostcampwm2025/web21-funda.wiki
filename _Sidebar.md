@@ -4,7 +4,7 @@
 ---
 
 ## Team Rule
-- [[Ground Rule]]
+- [[📜 Ground Rule]]
 - [[🎯 Goal]]
 - [[Schedule]]
 - [[Convention]]
