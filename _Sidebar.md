@@ -5,8 +5,10 @@
 
 ## Team Rule
 - [[Ground Rule]]
+- [[Goal]]
 - [[Schedule]]
 - [[Convention]]
+
 
 ---
 
