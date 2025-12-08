@@ -1,4 +1,4 @@
-## 기본 전략
+## 🌳 기본 전략
 Trunk Base Development + Dev 전략을 활용합니다.
 
 ```mermaid
