@@ -1,23 +1,30 @@
 ## Overview
 - [[🏠 Entry]]
-- [[🤝 Convention]]
-- [[🌿 Branch Strategy]]
-- [[☁️ API]]
 - [[🛠️ Tech Stack]]
+- [[💾 Data Model]]
+- [[☁️ API]]
 
 ---
 
-## Team Rule
-- [[📜 Ground Rule]]
+## 📜 Team Rule
 - [[🎯 Goal]]
+- [[📜 Ground Rule]]
 - [[📅 Schedule]]
+- [[🌿 Branch Strategy]]
+- [[🤝 Convention]]
 
 ---
 
-## Study & ADR
-- [[📚 Tech Talk]]
+## 🛡️ Testing & Deployment
+- [[🧪 Testing Strategy]]
+- [[🚀 CI/CD Pipeline]]
 
 ---
 
-## Archive
+## 📚 Study & ADR
+- [[🎤 Tech Talk]]
+
+---
+
+## 📅 Archive
 - [[📒 1주차 회고]]
