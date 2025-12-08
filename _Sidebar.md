@@ -1,5 +1,5 @@
 ## Overview
-- [[🏠 Home]]
+- [[Home]]
 - [[🛠️ Tech Stack]]
 - [[💾 Data Model]]
 - [[☁️ API]]
