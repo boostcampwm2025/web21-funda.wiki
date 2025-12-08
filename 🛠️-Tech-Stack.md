@@ -2,9 +2,13 @@
 
 <br/>
 
-# 🗂️ 프로젝트 관리
+# 🗂️ Common
 
 ### <img src="https://img.shields.io/badge/Typescript-FAEDCB?style=flat&logo=Typescript&logoColor=black">
+
+설명
+
+### <img src="https://img.shields.io/badge/Node.js-FAEDCB?style=flat&logo=Node.js&logoColor=black">
 
 설명
 
@@ -20,6 +24,6 @@
 
 # ⚙️ Backend
 
-### <img src="https://img.shields.io/badge/Node.js-C8E5FF?style=flat&logo=Node.js&logoColor=black">
+### <img src="https://img.shields.io/badge/NestJS-C8E5FF?style=flat&logo=NestJS&logoColor=black"> · version
 
 설명
