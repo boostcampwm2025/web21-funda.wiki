@@ -4,7 +4,7 @@
 
 # 🗂️ 프로젝트 관리
 
-### <img src="https://img.shields.io/badge/Typescript-D3D3D3?style=flat&logo=Typescript&logoColor=black">
+### <img src="https://img.shields.io/badge/Typescript-FAEDCB?style=flat&logo=Typescript&logoColor=black">
 
 설명
 
@@ -12,7 +12,7 @@
 
 # 🎨 Frontend
 
-### <img src="https://img.shields.io/badge/React-A2D9FF?style=flat&logo=React&logoColor=black"> · version
+### <img src="https://img.shields.io/badge/React-DAF2ED?style=flat&logo=React&logoColor=black"> · version
 
 설명
 
@@ -20,6 +20,6 @@
 
 # ⚙️ Backend
 
-### <img src="https://img.shields.io/badge/Node.js-62BDB2?style=flat&logo=Node.js&logoColor=black">
+### <img src="https://img.shields.io/badge/Node.js-C8E5FF?style=flat&logo=Node.js&logoColor=black">
 
 설명
