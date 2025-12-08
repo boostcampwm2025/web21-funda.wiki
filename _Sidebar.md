@@ -6,7 +6,7 @@
 ## Team Rule
 - [[📜 Ground Rule]]
 - [[🎯 Goal]]
-- [[Schedule]]
+- [[📅 Schedule]]
 - [[Convention]]
 
 ---
