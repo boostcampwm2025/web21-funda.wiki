@@ -74,8 +74,8 @@ gitGraph
 
 목적 | 브랜치명 예시 | 설명
 -- | -- | --
-메인 (Stable) | main | 항상 안정적이며 배포된 버전입니다. 절대 직접 커밋하지 않습니다. dev 브랜치가 QA 완료 후 병합됩니다.
-통합 (Trunk) | dev | 모든 개발 작업의 중심입니다. 모든 작업 브랜치(feature, fix, chore)는 이 브랜치로 병합됩니다.
+메인 (Stable) | main | 항상 안정적이며 배포된 버전입니다. <br/> 절대 직접 커밋하지 않습니다. dev 브랜치가 QA 완료 후 병합됩니다.
+통합 (Trunk) | dev | 모든 개발 작업의 중심입니다. <br/> 모든 작업 브랜치(feature, fix, chore)는 이 브랜치로 병합됩니다.
 기능 개발 | feature/new-login | 새로운 기능 개발용
 버그 수정 | fix/search-error | 모든 버그 수정용
 기타 작업 | chore/update-package | 라이브러리 업데이트, 설정 파일 수정 등 기능/버그 수정과 관련 없는 작업용
