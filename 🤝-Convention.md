@@ -14,7 +14,7 @@
 | CSS 클래스 / ID | `kebab-case` | `.user-card {}`, `#main-section {}` |
 | 서브패스(Suffix) | 파일명 끝에 역할 명시 | `user.api.ts`, `auth.store.ts`, `error.handler.ts` |
 
----
+<br/>
 
 ### 🧩 서브패스 명명 규칙 (Subpath Naming)
 
@@ -33,7 +33,7 @@
 | `*.service.ts` | **(BE)** 비즈니스 로직 |
 | `*.controller.ts` | **(BE)** 라우팅 및 요청 핸들러 |
 
----
+<br/>
 
 ### 🧩 코드 요소 명명 규칙
 
@@ -53,7 +53,6 @@
 
 ### Prettier
 
-
 설정 | 값 | 설명
 -- | -- | --
 "singleQuote" | true | 작은따옴표(single quote) 사용
@@ -67,96 +66,30 @@
 플러그인 "prettier-plugin-tailwindcss" | 사용 | Tailwind CSS 클래스 자동 정렬
 플러그인 "prettier-plugin-sort-imports" | 사용 | import 문 자동 정렬
 
-
-
 <br/>
 
 ### ESlint
 
-```js
-// eslint.config.js
-
-import globals from 'globals';
-import js from '@eslint/js';
-import tseslint from 'typescript-eslint';
-import importPlugin from 'eslint-plugin-import';
-import simpleImportSort from 'eslint-plugin-simple-import-sort';
-import prettierPlugin from 'eslint-plugin-prettier';
-import eslintConfigPrettier from 'eslint-config-prettier';
-import { builtinModules } from 'node:module';
-
-export default [
-  {
-    files: ['packages/**/*.ts'],
-    plugins: {
-      '@typescript-eslint': tseslint.plugin,
-      import: importPlugin,
-      'simple-import-sort': simpleImportSort,
-      prettier: prettierPlugin,
-    },
-    languageOptions: {
-      ecmaVersion: 'latest',
-      sourceType: 'module',
-    },
-    rules: {
-      'prettier/prettier': 'error',
-      'simple-import-sort/imports': [
-        'error',
-        {
-          groups: [
-            // Node.js builtins
-            [`^(${builtinModules.join('|')})(/.*|$)`],
-            // Packages
-            // eslint-disable-next-line no-useless-escape
-            ['^@?\w'],
-            // Internal packages
-            ['^(packages)(/.*|$)'],
-            // Side effect imports
-            ['^\u0000'],
-            // Parent imports
-            ['^..(?<!/?$)', '^../?$'],
-            // Other relative imports
-            ['^./(?=.*/)(?!/?$)', '^.(?!/?$)', '^./?$'],
-            // Style imports
-            ['^.+.s?css$'],
-            // Type imports
-            ['^.+.d.ts$'],
-          ],
-        },
-      ],
-      '@typescript-eslint/no-explicit-any': 'warn',
-      'simple-import-sort/exports': 'error',
-      'arrow-body-style': ['error', 'as-needed'],
-      'prefer-arrow-callback': ['error'],
-      '@typescript-eslint/no-explicit-any': 'warn',
-    },
-  },
-  js.configs.recommended,
-  ...tseslint.configs.recommended,
-  eslintConfigPrettier,
-  {
-    files: ['packages/frontend/**/*.ts'],
-    languageOptions: {
-      globals: {
-        ...globals.browser,
-        ...globals.es2020,
-      },
-    },
-  },
-  {
-    files: ['packages/backend/**/*.ts'],
-    languageOptions: {
-      globals: {
-        ...globals.node,
-        ...globals.es2020,
-      },
-    },
-  },
-  {
-    ignores: ['**/node_modules/**', '**/.yarn/**', '**/public/**', '**/dist/**', '**/logs/**'],
-  },
-];
-```
+| 항목  | 설정 값  | 설명   |
+| --------- | --------------- | ------------ |
+| **ESLint 버전** | 최신 (`ecmaVersion: 'latest'`)  | 최신 ECMAScript 기능을 분석하도록 설정  |
+| **파서 옵션**  | `sourceType: 'module'` | ES Module 사용  |
+| **플러그인** | `@typescript-eslint`, `import`, `simple-import-sort`, `prettier` | TS 분석·정렬·형식검사 기능 제공 |
+| **Node Builtins 정렬**   | 활성화   | Node 내장 모듈을 최상단 그룹에 배치  |
+| **패키지 정렬**  | 활성화    | npm 패키지 import들을 자동 정렬   |
+| **내부 패키지 정렬** | `packages/` 우선 정렬  | 모노레포 구조 기준 그룹화  |
+| **Side-effect import 처리**  | 활성화     | `import './reset.css'` 같은 케이스 감지 |
+| **Relative import 정렬 규칙**  | 활성화     | `../`, `./` 등 경로 단계 별로 자동 정렬   |
+| **스타일 파일 정렬**   | `.css`, `.scss`     | 스타일 파일 import는 마지막    |
+| **타입 선언 import 분리**   | `*.d.ts`    | 타입 선언 파일을 마지막 그룹으로 분리  |
+| **prettier/prettier**  | `error`   | Prettier 형식 불일치 → 오류 처리          |
+| **simple-import-sort/imports** | `error`  | import 문 모두 정렬 강제  |
+| **simple-import-sort/exports** | `error`      | export 정렬 강제   |
+| **no-explicit-any**  | `warn`    | any 사용을 경고 레벨로 표시      |
+| **arrow-body-style**   | `['error', 'as-needed']`     | 불필요한 중괄호 제거  |
+| **prefer-arrow-callback**  | `['error']`  | 콜백은 화살표 함수로 통일    |
+| **글로벌 환경**   | FE: browser / BE: node  | frontend, backend 각각의 환경을 명확히 설정 |
+| **ignore 설정**  | `node_modules`, `.yarn`, `public`, `dist`, `logs` | 린팅 제외 디렉토리  |
 
 <br/>
 
@@ -178,7 +111,7 @@ export default [
 | `ci` | CI/CD, 배포 파이프라인 관련 설정 변경 |
 | `lint` | format, lint, fix |
 
----
+<br/>
 
 ### 💡 중요 포인트
 - **한 커밋에는 한 가지 목적만 포함**합니다.
