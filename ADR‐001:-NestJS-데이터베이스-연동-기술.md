@@ -14,7 +14,7 @@
 1. mysql2
     - SQL을 직접 작성해서 실행하는 가장 로우 레벨 방식
 2. TypeORM **(선택됨)**
-    - TypeScript로 작성된 NestJS 공식 문서에서 기본으로 안내하는 ORM. 데코레이터 패턴을 적극 사용함
+    - NestJS 공식 문서에서 기본으로 안내하는 TypeScript로 작성된 ORM. 데코레이터 패턴을 적극 사용함
     - [NestJS 공식 문서 출처](https://docs.nestjs.com/techniques/database)
 
 
