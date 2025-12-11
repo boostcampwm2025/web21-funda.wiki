@@ -24,7 +24,7 @@
 
 ## 📚 Study & ADR
 - [[🎤 Tech Talk]]
-- [[ADR: someone's..]]
+- [ADR-001: NestJS 데이터베이스 연동 기술](./ADR‐001:-NestJS-데이터베이스-연동-기술)
 
 ---
 
