@@ -1,6 +1,4 @@
-# 🛠 Tech Stack
-
-`Funda`는 **TurboRepo**를 기반으로 한 **모노레포** 구조를 따르며, **React**와 **NestJS**를 사용하여 개발하고 있습니다.
+> `Funda`는 **TurboRepo**를 기반으로 한 **모노레포** 구조를 따르며, **React**와 **NestJS**를 사용하여 개발하고 있습니다.
 
 ## 🏗 Common Infrastructure
 
