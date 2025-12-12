@@ -4,8 +4,8 @@
 - [[📂 Folder Structure]]
 - [[💾 Data Model]]
 - [[☁️ API]]
-- [Proposal](https://www.figma.com/proto/HEWgmSg8CCAQtddu9djQC1/PPT?node-id=0-1&t=U8oLDfPVILFtFFaj-1)
-- [Design](https://www.figma.com/design/j5w50j8rlrqLmdJKVoewXB/Design?node-id=1-3&t=AhvX4l81McLjmah1-1)
+- [📃 Proposal](https://www.figma.com/proto/HEWgmSg8CCAQtddu9djQC1/PPT?node-id=0-1&t=U8oLDfPVILFtFFaj-1)
+- [🎨 Design](https://www.figma.com/design/j5w50j8rlrqLmdJKVoewXB/Design?node-id=1-3&t=AhvX4l81McLjmah1-1)
 
 ---
 
