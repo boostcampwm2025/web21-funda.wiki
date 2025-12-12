@@ -31,5 +31,5 @@
 ---
 
 ## 📅 Archive
-- [1주차 기획서](https://www.figma.com/proto/HEWgmSg8CCAQtddu9djQC1/PPT?page-id=0%3A1&node-id=1-40&p=f&viewport=-606%2C-1289%2C0.68&t=yA2N7Xz1N4Muvzef-1&scaling=min-zoom&content-scaling=fixed)
+- [기획서](https://www.figma.com/proto/HEWgmSg8CCAQtddu9djQC1/PPT?node-id=0-1&t=U8oLDfPVILFtFFaj-1)
 - [Design](https://www.figma.com/design/j5w50j8rlrqLmdJKVoewXB/Design?node-id=1-3&t=AhvX4l81McLjmah1-1)
