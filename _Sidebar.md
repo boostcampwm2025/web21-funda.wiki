@@ -35,7 +35,7 @@
 ---
 
 ## 🎙️ Demo
-- [📃 Week 1](https://www.figma.com/proto/HEWgmSg8CCAQtddu9djQC1/PPT?node-id=0-1&t=U8oLDfPVILFtFFaj-1)
+- [Week 1](https://www.figma.com/proto/HEWgmSg8CCAQtddu9djQC1/PPT?node-id=0-1&t=U8oLDfPVILFtFFaj-1)
 
 
 ## 📅 Archive
