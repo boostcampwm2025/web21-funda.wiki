@@ -39,6 +39,8 @@
 - [Week 2](https://funda-week-2-demo-217574908810.us-west1.run.app/)
 - [Week 3](https://funda-week3-presentation.netlify.app/)
 
+---
+
 ## 📅 Archive
 - [[2026‐01‐05 회의록]]
 - [[2026‐01‐06 회의록]]
