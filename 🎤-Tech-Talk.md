@@ -5,8 +5,6 @@
 ### 1주차
 - `재광` [Storybook](https://chaen-notio.notion.site/Storybook-2c7ed971258f80df8a40ea2a21dcf22f)
 
-<br>
-
 ### 2주차
 - `채원` [Prometheus & Grafana 모니터링 시스템](https://chaen-notio.notion.site/Prometheus-Grafana-2cded971258f80ce8f76cb499c162c6a)
 - `준혁` [Node.js Docker Base Image 비교 및 선정 가이드](https://chaen-notio.notion.site/Node-js-Docker-Base-Image-2cded971258f80bb8022c853fcd6080d)
