@@ -36,6 +36,7 @@
 - [[ADR‐008: 효과음 재생 구현 방식]]
 - [[ADR‐009: SRS 복습 시스템 도입]]
 - [[ADR-010: Monitoring & Logging Architecture]]
+- [[ADR 011: 이메일 리텐션 배치 처리 도입]]
 ---
 
 ## 🎙️ Demo
