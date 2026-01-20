@@ -1,6 +1,6 @@
 - 작성일: 2026-01-18
 - 작성자: 박준혁
-- 상태: Proposed
+- 상태: Accepted
 
 ## Context
 
