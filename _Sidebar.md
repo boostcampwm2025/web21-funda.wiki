@@ -38,6 +38,7 @@
 - [[ADR-010: Monitoring & Logging Architecture]]
 - [[ADR 011: 이메일 리텐션 배치 처리 도입]]
 - [[ADR‐012: 1:1 배틀을 위한 실시간 통신 선택]]
+- [[ADR‐013: 문제 생성 자동화를 위한 n8n 도입]]
 ---
 
 ## 🎙️ Demo
