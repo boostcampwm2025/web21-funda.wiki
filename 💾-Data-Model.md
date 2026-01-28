@@ -2,4 +2,4 @@
 
 <br>
 
-이미지 삽입
+<img width="1172" height="825" alt="스크린샷 2026-01-28 오후 4 39 42" src="https://github.com/user-attachments/assets/8687e2a9-e42f-4117-a450-e982ea141ffa" />
