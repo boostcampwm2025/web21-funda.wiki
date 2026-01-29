@@ -47,6 +47,7 @@
 - [Week 2](https://funda-week-2-demo-217574908810.us-west1.run.app/)
 - [Week 3](https://funda-week3-presentation.netlify.app/)
 - [Week 4](https://genuine-caramel-c9a166.netlify.app/)
+- [Week 6](https://zippy-empanada-b0e6df.netlify.app/)
 
 ---
 
