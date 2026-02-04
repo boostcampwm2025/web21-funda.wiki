@@ -50,6 +50,7 @@
 - [Week 4](https://genuine-caramel-c9a166.netlify.app/)
 - [Week 5](https://magenta-manatee-9dec1d.netlify.app/)
 - [Week 6](https://zippy-empanada-b0e6df.netlify.app/)
+- [Week 7](https://www.figma.com/proto/HEWgmSg8CCAQtddu9djQC1/Web21-PPT?node-id=148-1840&p=f)
 
 ---
 
